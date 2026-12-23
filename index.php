@@ -8,5 +8,5 @@ define("DOMAIN_NAME","NA");
 $url = explode('/', $_SERVER['REQUEST_URI']);define("F_D",0);
 include('DIZ/engine.php');
 
-
+echo "Hello";
  ?>
